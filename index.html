@@ -21,6 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" type="image/webp" href="assets/korvex-banner-800.webp" imagesrcset="assets/korvex-banner-800.webp 800w, assets/korvex-banner-1200.webp 1200w" imagesizes="(max-width: 560px) calc(100vw - 32px), 560px">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -460,7 +461,7 @@
       .step::after { display: none; }
       .tools-layout { grid-template-columns: 1fr; }
       .contact-panel { grid-template-columns: 1fr; }
-      .qr-card { justify-self: start; transform: none; width: 220px; }
+      .qr-card { justify-self: center; transform: none; width: 220px; margin-inline: auto; }
       .dialog-inner { grid-template-columns: 1fr; }
       .dialog-media .main-shot img { max-height: 42vh; }
     }
@@ -509,6 +510,7 @@
       .stage-chip { font-size: 10.5px; padding: 8px 12px; }
       .footer-inner { flex-direction: column; align-items: flex-start; }
       .dialog-thumbs button { width: 62px; height: 48px; }
+      .qr-card { width: min(230px, 100%); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -586,7 +588,7 @@
           </svg>
           <span class="stage-chip"><i aria-hidden="true"></i> Identity · Print · Digital</span>
           <figure class="stage-card">
-            <img src="assets/korvex-banner.png" alt="Фирменный баннер KORVEX Visual Systems" width="1800" height="1200" fetchpriority="high">
+            <img src="assets/korvex-banner-1200.webp" srcset="assets/korvex-banner-800.webp 800w, assets/korvex-banner-1200.webp 1200w" sizes="(max-width: 560px) calc(100vw - 32px), 560px" alt="Фирменный баннер KORVEX Visual Systems" width="1200" height="800" fetchpriority="high" decoding="async">
             <figcaption><b>KORVEX Visual Systems</b><span>Brand System</span></figcaption>
           </figure>
           <div class="stage-badge" aria-hidden="true">
@@ -619,7 +621,7 @@
         <button class="case-card wide-7 reveal" type="button" data-case="korvex" aria-label="Открыть кейс KORVEX Visual Systems">
           <div class="case-media">
             <span class="case-badge">Айдентика</span>
-            <img src="assets/korvex-banner.png" alt="Баннер KORVEX Visual Systems с логотипом и сетью узлов" width="1800" height="1200" loading="lazy">
+            <img src="assets/korvex-banner-800.webp" srcset="assets/korvex-banner-800.webp 800w, assets/korvex-banner-1200.webp 1200w" sizes="(max-width: 820px) calc(100vw - 32px), (max-width: 1020px) 50vw, 680px" alt="Баннер KORVEX Visual Systems с логотипом и сетью узлов" width="1200" height="800" loading="lazy" decoding="async">
           </div>
           <div class="case-body">
             <div class="case-tags"><span class="tag">Брендинг</span><span class="tag">Логотип</span><span class="tag">Носители</span></div>
@@ -632,7 +634,7 @@
         <button class="case-card wide-5 reveal delay-1" type="button" data-case="aviakassa" aria-label="Открыть кейс avia kassa">
           <div class="case-media">
             <span class="case-badge">Логотип</span>
-            <img src="assets/aviakassa-badge.png" alt="Логотип avia kassa в синем круге" width="1080" height="1080" loading="lazy">
+            <img src="assets/aviakassa-badge.png" alt="Логотип avia kassa в синем круге" width="1080" height="1080" loading="lazy" decoding="async">
           </div>
           <div class="case-body">
             <div class="case-tags"><span class="tag">Знак</span><span class="tag">Цвет</span><span class="tag">Айдентика</span></div>
@@ -645,7 +647,7 @@
         <button class="case-card wide-5 reveal" type="button" data-case="balance" aria-label="Открыть кейс Balance">
           <div class="case-media">
             <span class="case-badge">Минимализм</span>
-            <img src="assets/balance-logo.webp" alt="Минималистичный логотип Balance из четырёх чёрных штрихов" width="600" height="600" loading="lazy">
+            <img src="assets/balance-logo.webp" alt="Минималистичный логотип Balance из четырёх чёрных штрихов" width="600" height="600" loading="lazy" decoding="async">
           </div>
           <div class="case-body">
             <div class="case-tags"><span class="tag">Знак</span><span class="tag">Типографика</span></div>
@@ -658,7 +660,7 @@
         <button class="case-card wide-7 reveal delay-1" type="button" data-case="syncy" aria-label="Открыть кейс Syncy">
           <div class="case-media">
             <span class="case-badge">Digital</span>
-            <img src="assets/syncy-ui.webp" alt="UI-концепт лендинга Syncy с градиентной карточкой" width="1024" height="768" loading="lazy">
+            <img src="assets/syncy-ui.webp" alt="UI-концепт лендинга Syncy с градиентной карточкой" width="1024" height="768" loading="lazy" decoding="async">
           </div>
           <div class="case-body">
             <div class="case-tags"><span class="tag">UI</span><span class="tag">Лендинг</span><span class="tag">Градиент</span></div>
@@ -671,7 +673,7 @@
         <a class="case-card wide-5 viskoza reveal" href="viskoza.html" aria-label="Открыть кейс Viskoza Clothing">
           <div class="case-media">
             <span class="case-badge">Кейс · Fashion</span>
-            <img src="assets/viskoza-ig-01.png" alt="Кейс Viskoza Clothing: обложка Instagram-карусели с манекеном в зелёном образе" width="1080" height="1350" loading="lazy">
+            <img src="assets/viskoza-ig-01-800.webp" srcset="assets/viskoza-ig-01-480.webp 480w, assets/viskoza-ig-01-800.webp 800w, assets/viskoza-ig-01-1080.webp 1080w" sizes="(max-width: 820px) calc(100vw - 32px), (max-width: 1020px) 50vw, 480px" alt="Кейс Viskoza Clothing: обложка Instagram-карусели с манекеном в зелёном образе" width="1080" height="1350" loading="lazy" decoding="async">
           </div>
           <div class="case-body">
             <div class="case-tags"><span class="tag">Айдентика</span><span class="tag">Instagram</span><span class="tag">Промо</span></div>
@@ -684,7 +686,7 @@
         <button class="case-card wide-7 reveal delay-1 case-gradient" type="button" data-case="gradient" aria-label="Открыть кейс Gradient Forms">
           <div class="case-media">
             <span class="case-badge">Digital-графика</span>
-            <img src="assets/gradient-form.webp" alt="Градиентная форма мятного и бирюзового цвета с зернистой текстурой" width="465" height="620" loading="lazy">
+            <img src="assets/gradient-form-470.webp" alt="Градиентная форма мятного и бирюзового цвета с зернистой текстурой" width="470" height="626" loading="lazy" decoding="async">
           </div>
           <div class="case-body">
             <div class="case-tags"><span class="tag">Градиент</span><span class="tag">Обложки</span><span class="tag">Серия</span></div>
@@ -819,7 +821,7 @@
           </div>
         </div>
         <div class="qr-card">
-          <img src="assets/qr-telegram.png" alt="QR-код Telegram @KORVEX_design" width="305" height="305" loading="lazy">
+          <img src="assets/qr-telegram.png" alt="QR-код Telegram @KORVEX_design" width="305" height="305" loading="lazy" decoding="async">
           <p>Наведите камеру → <b>@KORVEX_design</b></p>
         </div>
       </div>
@@ -890,7 +892,7 @@
           ],
           tags: ['Логотип', 'Брендинг', 'Визуальная система', 'Носители'],
           images: [
-            { src: 'assets/korvex-banner.png', alt: 'Фирменный баннер KORVEX Visual Systems' },
+            { src: 'assets/korvex-banner-1200.webp', alt: 'Фирменный баннер KORVEX Visual Systems' },
             { src: 'assets/korvex-logo.png', alt: 'Логотип KORVEX Visual Systems' }
           ]
         },
@@ -965,7 +967,7 @@
           ],
           tags: ['Логотип', 'Fashion', 'Леттеринг', 'Знак'],
           images: [
-            { src: 'assets/viskoza-logo.png', alt: 'Логотип Viskoza Clothing: розовый леттеринг с вешалкой на тёмном фоне' }
+            { src: 'assets/viskoza-logo-800.webp', alt: 'Логотип Viskoza Clothing: розовый леттеринг с вешалкой на тёмном фоне' }
           ]
         },
         gradient: {
@@ -983,7 +985,7 @@
           ],
           tags: ['Digital-графика', 'Градиент', 'Обложки'],
           images: [
-            { src: 'assets/gradient-form.webp', alt: 'Градиентная форма мятного и бирюзового цвета' },
+            { src: 'assets/gradient-form-470.webp', alt: 'Градиентная форма мятного и бирюзового цвета' },
             { src: 'assets/syncy-ui.webp', alt: 'Пример применения градиента в digital-макете' }
           ]
         }
