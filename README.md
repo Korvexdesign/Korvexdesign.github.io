@@ -1,1 +1,0 @@
-KORVEX Visual Systems - portfolio

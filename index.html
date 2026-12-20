@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Андрей Пятков — графический дизайнер | KORVEX Visual Systems</title>
+  <meta name="description" content="Портфолио Андрея Пяткова (KORVEX Visual Systems): айдентика и логотипы, полиграфия и мерч, digital-графика. Кейсы, процесс работы и контакты для заказа.">
+  <meta name="theme-color" content="#0d1117">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://Korvexdesign.github.io/">
+  <link rel="canonical" href="https://Korvexdesign.github.io/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Андрей Пятков — графический дизайнер | KORVEX Visual Systems">
+  <meta property="og:description" content="Айдентика, логотипы, полиграфия и digital-графика. Сложные идеи — в ясный визуал.">
+  <meta property="og:image" content="https://Korvexdesign.github.io/assets/korvex-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Андрей Пятков — графический дизайнер">
+  <meta name="twitter:description" content="Айдентика, логотипы, полиграфия и digital-графика.">
+  <meta name="twitter:image" content="https://Korvexdesign.github.io/assets/korvex-banner.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial,sans-serif' font-size='38' font-weight='900' text-anchor='middle' fill='%2319a7c4'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Андрей Пятков",
+    "alternateName": "KORVEX Visual Systems",
+    "jobTitle": "Графический дизайнер",
+    "sameAs": ["https://t.me/KORVEX_design"],
+    "knowsAbout": ["Графический дизайн", "Айдентика", "Брендинг", "Типографика", "Полиграфия", "Digital-графика", "UI-дизайн"]
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #0d1117;
+      --ink-2: #1a222d;
+      --muted: #5d6878;
+      --paper: #f4f2ec;
+      --paper-2: #eae7df;
+      --card: #ffffff;
+      --teal: #0b7f9c;
+      --teal-deep: #075e75;
+      --teal-bright: #19a7c4;
+      --teal-soft: #d8f1f7;
+      --line: rgba(13, 17, 23, .12);
+      --line-strong: rgba(13, 17, 23, .22);
+      --shadow: 0 24px 60px -28px rgba(13, 17, 23, .35);
+      --radius: 26px;
+      --font-body: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --font-display: 'Unbounded', 'Bahnschrift', 'Segoe UI', sans-serif;
+      --maxw: 1200px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 16px;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.dialog-open { overflow: hidden; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button { font: inherit; color: inherit; }
+    h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; line-height: 1.08; letter-spacing: -.02em; margin: 0; }
+    p { margin: 0; }
+    ::selection { background: var(--teal-bright); color: #fff; }
+
+    :focus-visible {
+      outline: 3px solid var(--teal-bright);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: fixed; left: 16px; top: -60px; z-index: 1000;
+      background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px;
+      text-decoration: none; font-weight: 700; transition: top .2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+
+    /* progress bar */
+    .progress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--teal), var(--teal-bright));
+      z-index: 200; transition: width .08s linear;
+    }
+
+    .wrap { width: min(var(--maxw), calc(100% - 48px)); margin-inline: auto; }
+
+    /* subtle page background grid */
+    body::before {
+      content: "";
+      position: fixed; inset: 0; pointer-events: none; z-index: -1;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(25, 167, 196, .11), transparent 42%),
+        radial-gradient(circle at 92% 22%, rgba(11, 127, 156, .08), transparent 36%),
+        linear-gradient(rgba(13, 17, 23, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(13, 17, 23, .035) 1px, transparent 1px);
+      background-size: auto, auto, 64px 64px, 64px 64px;
+    }
+
+    /* ---------- header ---------- */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(244, 242, 236, .82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+      transition: border-color .25s ease, background .25s ease;
+    }
+    .site-header.scrolled { border-bottom-color: var(--line); background: rgba(244, 242, 236, .94); }
+    .header-inner { display: flex; align-items: center; gap: 24px; min-height: 78px; }
+    .brand { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; flex: none; }
+    .brand-mark { width: 176px; height: 44px; position: relative; overflow: hidden; flex: none; }
+    .brand-mark img { position: absolute; width: 176px; left: 0; top: -64px; max-width: none; mix-blend-mode: multiply; }
+    .brand-note { display: none; }
+
+    .nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+    .nav a {
+      text-decoration: none; font-weight: 600; font-size: 14.5px; padding: 9px 14px;
+      border-radius: 999px; color: var(--ink-2); transition: background .2s ease, color .2s ease;
+    }
+    .nav a:hover { background: rgba(13, 17, 23, .06); color: var(--ink); }
+
+    .header-cta {
+      display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+      background: var(--ink); color: #fff; font-weight: 700; font-size: 14px;
+      padding: 11px 18px; border-radius: 999px;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .header-cta:hover { background: var(--teal-deep); transform: translateY(-1px); }
+    .header-cta svg { width: 15px; height: 15px; }
+
+    .burger {
+      display: none; margin-left: auto; width: 46px; height: 46px; border-radius: 14px;
+      border: 1px solid var(--line-strong); background: rgba(255, 255, 255, .65);
+      cursor: pointer; position: relative; flex: none;
+    }
+    .burger span {
+      position: absolute; left: 13px; right: 13px; height: 2px; background: var(--ink);
+      transition: transform .25s ease, opacity .2s ease, top .25s ease;
+    }
+    .burger span:nth-child(1) { top: 16px; }
+    .burger span:nth-child(2) { top: 22px; }
+    .burger span:nth-child(3) { top: 28px; }
+    .burger[aria-expanded="true"] span:nth-child(1) { top: 22px; transform: rotate(45deg); }
+    .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .burger[aria-expanded="true"] span:nth-child(3) { top: 22px; transform: rotate(-45deg); }
+
+    /* ---------- hero ---------- */
+    .hero { padding: 64px 0 56px; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1.06fr .94fr; gap: 56px; align-items: center; }
+    .hero-grid > * { min-width: 0; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px;
+      font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--teal-deep);
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--teal); border-radius: 2px; }
+    .hero h1 { font-size: clamp(2.15rem, 5.1vw, 4.45rem); letter-spacing: -.03em; }
+    .hero h1 .accent { color: var(--teal); position: relative; white-space: nowrap; }
+    .hero h1 .accent::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: .04em; height: .09em;
+      background: linear-gradient(90deg, var(--teal-bright), rgba(25, 167, 196, .15));
+      border-radius: 99px; z-index: -1; opacity: .55;
+    }
+    .hero-lead { margin-top: 24px; max-width: 540px; font-size: clamp(1rem, 1.35vw, 1.15rem); color: var(--muted); }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 32px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 15px 24px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px;
+      border: 1px solid transparent; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--ink); color: #fff; box-shadow: 0 16px 30px -18px rgba(13, 17, 23, .8); }
+    .btn-primary:hover { background: var(--teal-deep); }
+    .btn-ghost { background: rgba(255, 255, 255, .55); border-color: var(--line-strong); color: var(--ink); }
+    .btn-ghost:hover { background: #fff; border-color: var(--ink); }
+    .btn svg { width: 17px; height: 17px; }
+    .hero-status { display: flex; align-items: center; gap: 10px; margin-top: 26px; font-size: 14px; color: var(--muted); font-weight: 600; }
+    .pulse-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--teal-bright); box-shadow: 0 0 0 0 rgba(25, 167, 196, .55); animation: pulse 2.2s infinite; flex: none; }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(25, 167, 196, .55); }
+      70% { box-shadow: 0 0 0 10px rgba(25, 167, 196, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(25, 167, 196, 0); }
+    }
+
+    .hero-stage { position: relative; min-height: 430px; width: 100%; max-width: 560px; justify-self: end; perspective: 1200px; }
+    .hero-stage::before {
+      content: ""; position: absolute; inset: 8% -4% 2% 6%; border-radius: 42px;
+      background: radial-gradient(circle at 70% 30%, rgba(25, 167, 196, .28), transparent 62%);
+      filter: blur(10px); z-index: 0;
+    }
+    .stage-card {
+      width: 100%; max-width: 100%; margin: 0;
+      position: relative; z-index: 1; border-radius: 28px; overflow: hidden;
+      background: #fff; border: 1px solid rgba(13, 17, 23, .08);
+      box-shadow: var(--shadow);
+      transform: translate3d(calc(var(--px, 0) * 10px), calc(var(--py, 0) * 10px), 0) rotate(-1.6deg);
+      transition: transform .25s ease-out;
+    }
+    .stage-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+    .stage-card figcaption {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 16px 20px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+    .stage-card figcaption b { color: var(--ink); font-family: var(--font-display); letter-spacing: 0; font-size: 13px; }
+    .stage-badge {
+      position: absolute; z-index: 2; right: -18px; bottom: 34px; width: 176px;
+      background: #fff; border-radius: 22px; padding: 14px; border: 1px solid rgba(13, 17, 23, .08);
+      box-shadow: 0 18px 40px -22px rgba(13, 17, 23, .55);
+      transform: translate3d(calc(var(--px, 0) * -16px), calc(var(--py, 0) * -16px), 0) rotate(3deg);
+      transition: transform .25s ease-out;
+    }
+    .stage-badge .logo-crop { height: 58px; overflow: hidden; position: relative; border-radius: 12px; background: #fff; }
+    .stage-badge .logo-crop img { position: absolute; width: 100%; left: 0; top: -43px; max-width: none; mix-blend-mode: multiply; }
+    .stage-badge p { margin-top: 10px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; }
+    .stage-chip {
+      position: absolute; z-index: 2; left: -16px; top: 28px;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      padding: 10px 15px; border-radius: 999px; box-shadow: 0 16px 30px -18px rgba(13, 17, 23, .8);
+      transform: translate3d(calc(var(--px, 0) * 14px), calc(var(--py, 0) * 14px), 0);
+      transition: transform .25s ease-out;
+    }
+    .stage-chip i { width: 7px; height: 7px; border-radius: 50%; background: var(--teal-bright); display: inline-block; }
+    .hero-net { position: absolute; right: -8px; top: -34px; width: 150px; height: 150px; z-index: 0; opacity: .55; pointer-events: none; }
+    .hero-net circle { fill: var(--teal); }
+    .hero-net circle.hollow { fill: var(--paper); stroke: var(--teal); stroke-width: 1.5; }
+    .hero-net line { stroke: var(--teal); stroke-width: 1; stroke-dasharray: 3 4; animation: dash 14s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -140; } }
+
+    /* ---------- marquee ---------- */
+    .marquee {
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, .45); overflow: hidden; padding: 16px 0;
+    }
+    .marquee-track { display: flex; align-items: center; gap: 36px; width: max-content; animation: marquee 32s linear infinite; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    .marquee span { display: inline-flex; align-items: center; gap: 36px; font-family: var(--font-display); font-weight: 600; font-size: 15px; letter-spacing: .01em; white-space: nowrap; color: var(--ink-2); }
+    .marquee span::after { content: "✦"; color: var(--teal); font-size: 13px; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ---------- sections ---------- */
+    .section { padding: 92px 0 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 40px; }
+    .kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 12.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--teal-deep); margin-bottom: 14px; }
+    .section h2 { font-size: clamp(1.8rem, 3.4vw, 3rem); letter-spacing: -.03em; }
+    .section-head p { max-width: 430px; color: var(--muted); font-size: 15.5px; }
+
+    /* works */
+    .works-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 22px; }
+    .case-card {
+      grid-column: span 4; position: relative; display: flex; flex-direction: column; text-align: left;
+      background: var(--card); border: 1px solid rgba(13, 17, 23, .09); border-radius: var(--radius);
+      overflow: hidden; padding: 0; cursor: pointer;
+      box-shadow: 0 12px 34px -26px rgba(13, 17, 23, .45);
+      transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    }
+    .case-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); border-color: rgba(11, 127, 156, .4); }
+    .case-card.wide-7 { grid-column: span 7; }
+    .case-card.wide-5 { grid-column: span 5; }
+    .case-card.wide-12 { grid-column: span 12; }
+    .case-media { position: relative; overflow: hidden; background: #e8ecf0; }
+    .case-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+    .case-card:hover .case-media img { transform: scale(1.045); }
+    .case-card.wide-7 .case-media { aspect-ratio: 3 / 2; background: #f2f4f5; }
+    .case-card.wide-5 .case-media { aspect-ratio: 16 / 10; background: #ffffff; }
+    .case-card.wide-5 .case-media img { object-fit: contain; padding: 16px; }
+    .case-card .case-media.square { aspect-ratio: 4 / 3; }
+    .case-card.wide-12 .case-media { aspect-ratio: 21 / 9; background: linear-gradient(120deg, #e4f5f1, #e3eef9 55%, #f4f1ea); }
+    .case-card.wide-12 .case-media img { object-fit: contain; padding: 16px 24px; }
+    .case-card.viskoza .case-media { aspect-ratio: 16 / 10; background: linear-gradient(140deg, #eef2e7, #dfe8d8); }
+    .case-card.wide-5.viskoza .case-media img { object-fit: contain; padding: 10px; object-position: center; }
+    .case-card.viskoza .case-badge { display: none; }
+    a.case-card { text-decoration: none; color: inherit; }
+    .case-card.case-gradient .case-media { aspect-ratio: 3 / 2; background: linear-gradient(120deg, #e4f5f1, #e3eef9 55%, #f4f1ea); }
+    .case-card.case-gradient .case-media img { object-fit: contain; padding: 14px 22px; }
+    .case-badge {
+      position: absolute; left: 16px; top: 16px; z-index: 1;
+      background: rgba(13, 17, 23, .82); color: #fff; backdrop-filter: blur(6px);
+      font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+      padding: 7px 12px; border-radius: 999px;
+    }
+    .case-body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .case-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag { font-size: 11.5px; font-weight: 700; letter-spacing: .04em; color: var(--teal-deep); background: var(--teal-soft); padding: 5px 10px; border-radius: 999px; }
+    .case-body h3 { font-size: clamp(1.15rem, 1.7vw, 1.48rem); letter-spacing: -.02em; }
+    .case-body p { color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+    .case-more { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: var(--ink); }
+    .case-more span { transition: transform .25s ease; display: inline-block; color: var(--teal); }
+    .case-card:hover .case-more span { transform: translateX(5px); }
+
+    /* services */
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .service-card {
+      background: rgba(255, 255, 255, .72); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 30px 28px 28px; position: relative; overflow: hidden;
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+    .service-card:hover { transform: translateY(-4px); background: #fff; border-color: rgba(11, 127, 156, .4); }
+    .service-num { font-family: var(--font-display); font-size: 13px; font-weight: 700; color: var(--teal); letter-spacing: .08em; }
+    .service-card h3 { margin-top: 22px; font-size: 1.3rem; letter-spacing: -.02em; }
+    .service-card p { margin-top: 10px; color: var(--muted); font-size: 14.5px; }
+    .service-card ul { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 8px; }
+    .service-card li { display: flex; gap: 10px; align-items: baseline; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+    .service-card li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal-bright); flex: none; transform: translateY(-2px); }
+    .service-card::after {
+      content: ""; position: absolute; right: -40px; top: -40px; width: 120px; height: 120px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(25, 167, 196, .16), transparent 70%); pointer-events: none;
+    }
+
+    /* process */
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; }
+    .step {
+      background: #fff; border: 1px solid rgba(13, 17, 23, .09); border-radius: 22px; padding: 26px 24px;
+      position: relative;
+    }
+    .step-num {
+      display: inline-flex; width: 38px; height: 38px; border-radius: 12px; align-items: center; justify-content: center;
+      background: var(--ink); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 14px;
+    }
+    .step h3 { margin-top: 18px; font-size: 1.08rem; letter-spacing: -.01em; }
+    .step p { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .step::after { content: ""; position: absolute; top: 44px; right: -14px; width: 8px; height: 8px; border-top: 2px solid var(--line-strong); border-right: 2px solid var(--line-strong); transform: rotate(45deg); }
+    .step:last-child::after { display: none; }
+
+    /* tools */
+    .tools-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 26px; align-items: stretch; }
+    .tools-quote {
+      background: var(--ink); color: #fff; border-radius: var(--radius); padding: 36px 34px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 28px; position: relative; overflow: hidden;
+    }
+    .tools-quote::before {
+      content: ""; position: absolute; right: -80px; bottom: -90px; width: 260px; height: 260px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(25, 167, 196, .45), transparent 68%);
+    }
+    .tools-quote blockquote { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(1.25rem, 2vw, 1.7rem); line-height: 1.28; letter-spacing: -.02em; position: relative; }
+    .tools-quote blockquote span { color: var(--teal-bright); }
+    .tools-quote p { color: rgba(255, 255, 255, .68); font-size: 14px; position: relative; max-width: 380px; }
+    .tools-panel { background: rgba(255, 255, 255, .74); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
+    .tools-panel h3 { font-size: 1.25rem; letter-spacing: -.02em; }
+    .tools-panel > p { color: var(--muted); font-size: 14.5px; margin-top: 8px; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .skill-tag { background: #fff; border: 1px solid var(--line-strong); border-radius: 999px; padding: 10px 16px; font-size: 14px; font-weight: 700; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+    .skill-tag:hover { background: var(--teal-soft); border-color: var(--teal); transform: translateY(-2px); }
+    .skill-tag.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+    /* contact */
+    .contact-panel {
+      background: var(--ink); color: #fff; border-radius: 34px; padding: clamp(30px, 5vw, 58px);
+      display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center;
+      position: relative; overflow: hidden; box-shadow: 0 34px 80px -46px rgba(13, 17, 23, .9);
+    }
+    .contact-panel::before {
+      content: ""; position: absolute; left: 30%; top: -40%; width: 520px; height: 520px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(25, 167, 196, .35), transparent 66%); pointer-events: none;
+    }
+    .contact-panel .kicker { color: var(--teal-bright); }
+    .contact-panel h2 { color: #fff; font-size: clamp(1.9rem, 3.8vw, 3.2rem); letter-spacing: -.03em; position: relative; }
+    .contact-panel h2 span { color: var(--teal-bright); }
+    .contact-panel .lead { margin-top: 18px; color: rgba(255, 255, 255, .72); font-size: 16px; max-width: 520px; position: relative; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; position: relative; }
+    .btn-light { background: #fff; color: var(--ink); }
+    .btn-light:hover { background: var(--teal-soft); }
+    .btn-outline-light { background: transparent; border-color: rgba(255, 255, 255, .28); color: #fff; }
+    .btn-outline-light:hover { border-color: #fff; background: rgba(255, 255, 255, .08); }
+    .qr-card {
+      position: relative; background: #fff; color: var(--ink); border-radius: 22px; padding: 16px 16px 14px;
+      justify-self: end; width: min(244px, 100%); text-align: center; transform: none;
+      box-shadow: 0 24px 50px -26px rgba(0, 0, 0, .6);
+    }
+    .qr-card img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 10px; background: #fff; }
+    .qr-card p { margin-top: 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+    .qr-card p b { color: var(--ink); }
+
+    /* footer */
+    .site-footer { padding: 34px 0 40px; }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; border-top: 1px solid var(--line); padding-top: 26px; }
+    .footer-brand { display: flex; align-items: center; gap: 14px; }
+    .footer-logo { font-family: var(--font-display); font-weight: 800; font-size: 18px; letter-spacing: -.02em; }
+    .footer-logo small { display: block; font-family: var(--font-body); font-weight: 700; font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
+    .footer-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; color: var(--muted); font-size: 13.5px; }
+    .footer-meta a { text-decoration: none; font-weight: 700; color: var(--ink-2); }
+    .footer-meta a:hover { color: var(--teal-deep); }
+    .to-top { display: inline-flex; align-items: center; gap: 8px; }
+
+    /* reveal animation */
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1); }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    .delay-1 { transition-delay: .08s; }
+    .delay-2 { transition-delay: .16s; }
+    .delay-3 { transition-delay: .24s; }
+
+    /* toast */
+    .toast {
+      position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 20px);
+      background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 999px;
+      font-size: 14px; font-weight: 700; opacity: 0; pointer-events: none; z-index: 300;
+      transition: opacity .25s ease, transform .25s ease; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .6);
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* ---------- dialog ---------- */
+    .case-dialog {
+      position: relative;
+      width: min(1040px, calc(100vw - 32px)); max-height: min(88vh, 900px);
+      border: none; border-radius: 28px; padding: 0; background: var(--paper); color: var(--ink);
+      box-shadow: 0 40px 100px -30px rgba(0, 0, 0, .65); overflow: hidden;
+    }
+    .case-dialog::backdrop { background: rgba(8, 12, 18, .66); backdrop-filter: blur(6px); }
+    .dialog-inner { display: grid; grid-template-columns: 1.05fr .95fr; max-height: inherit; overflow: auto; }
+    .dialog-media { background: #0d1117; display: flex; flex-direction: column; min-height: 100%; }
+    .dialog-media .main-shot { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 280px; padding: 16px; }
+    .dialog-media .main-shot img { max-height: 58vh; width: 100%; height: auto; object-fit: contain; border-radius: 16px; background: #fff; }
+    .dialog-thumbs { display: flex; gap: 10px; padding: 0 16px 16px; flex-wrap: wrap; }
+    .dialog-thumbs button {
+      width: 74px; height: 56px; padding: 0; border-radius: 12px; overflow: hidden; cursor: pointer;
+      border: 2px solid transparent; background: #fff; opacity: .65; transition: opacity .2s ease, border-color .2s ease;
+    }
+    .dialog-thumbs button img { width: 100%; height: 100%; object-fit: cover; }
+    .dialog-thumbs button:hover { opacity: 1; }
+    .dialog-thumbs button.active { opacity: 1; border-color: var(--teal-bright); }
+    .dialog-body { padding: 34px 34px 30px; position: relative; }
+    .dialog-close {
+      position: absolute; top: 16px; right: 16px; z-index: 20; width: 42px; height: 42px; border-radius: 50%;
+      border: 1px solid var(--line-strong); background: rgba(255, 255, 255, .9); cursor: pointer;
+      font-size: 22px; line-height: 1; display: grid; place-items: center; transition: background .2s ease, transform .2s ease;
+    }
+    .dialog-close:hover { background: #fff; transform: rotate(90deg); }
+    .dialog-body .kicker { margin-bottom: 10px; }
+    .dialog-body h2 { font-size: clamp(1.5rem, 2.7vw, 2.15rem); letter-spacing: -.03em; padding-right: 40px; }
+    .dialog-lead { margin-top: 14px; color: var(--ink-2); font-size: 15.5px; font-weight: 600; }
+    .dialog-text { margin-top: 16px; display: grid; gap: 12px; color: var(--muted); font-size: 14.5px; line-height: 1.62; }
+    .dialog-meta { margin: 22px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+    .dialog-meta div { min-width: 0; }
+    .dialog-meta dt { font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .dialog-meta dd { margin: 0; font-size: 14px; font-weight: 700; color: var(--ink); }
+    .dialog-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .dialog-cta { margin-top: 24px; }
+
+    /* ---------- responsive ---------- */
+    @media (max-width: 1020px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 44px; }
+      .hero-stage { min-height: 0; max-width: 620px; margin-inline: auto; width: 100%; justify-self: center; }
+      .case-card { grid-column: span 6; }
+      .case-card.wide-7, .case-card.wide-5 { grid-column: span 6; }
+      .case-card.wide-12 { grid-column: span 12; }
+      .services-grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .step::after { display: none; }
+      .tools-layout { grid-template-columns: 1fr; }
+      .contact-panel { grid-template-columns: 1fr; }
+      .qr-card { justify-self: start; transform: none; width: 220px; }
+      .dialog-inner { grid-template-columns: 1fr; }
+      .dialog-media .main-shot img { max-height: 42vh; }
+    }
+
+    @media (max-width: 820px) {
+      .header-inner { min-height: 70px; gap: 12px; }
+      .brand-mark { width: 150px; height: 38px; }
+      .brand-mark img { width: 150px; top: -55px; }
+      .burger { display: block; }
+      .header-cta { display: none; }
+      .nav {
+        position: absolute; left: 16px; right: 16px; top: calc(100% + 8px);
+        flex-direction: column; align-items: stretch; gap: 4px; padding: 12px;
+        background: rgba(250, 249, 246, .98); border: 1px solid var(--line-strong); border-radius: 22px;
+        box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(-10px);
+        transition: opacity .22s ease, transform .22s ease, visibility .22s ease;
+      }
+      .nav.open { opacity: 1; visibility: visible; transform: none; }
+      .nav a { padding: 12px 14px; font-size: 16px; }
+      .nav .nav-cta {
+        margin-top: 6px; text-align: center; background: var(--ink); color: #fff; font-weight: 800;
+      }
+      .section { padding-top: 68px; }
+      .section-head { flex-direction: column; align-items: flex-start; gap: 14px; margin-bottom: 28px; }
+      .works-grid { gap: 16px; }
+      .case-card, .case-card.wide-7, .case-card.wide-5 { grid-column: span 12; }
+      .case-card.wide-7 .case-media, .case-card.wide-5 .case-media { aspect-ratio: 16 / 10; }
+      .case-card.wide-12 .case-media { aspect-ratio: 16 / 9; }
+      .process-grid { grid-template-columns: 1fr; }
+      .hero { padding: 42px 0 44px; }
+      .stage-badge { right: -4px; bottom: 18px; width: 150px; }
+      .stage-chip { left: -4px; top: 14px; }
+      .hero-net { right: -24px; top: -44px; opacity: .35; }
+      .dialog-body { padding: 26px 22px 24px; }
+      .dialog-meta { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .wrap { width: calc(100% - 32px); }
+      .hero h1 .accent { white-space: normal; }
+      .btn { width: 100%; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .stage-badge { width: 132px; right: 6px; padding: 10px; }
+      .stage-badge .logo-crop { height: 46px; }
+      .stage-badge .logo-crop img { width: 100%; top: -31px; }
+      .stage-chip { font-size: 10.5px; padding: 8px 12px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+      .dialog-thumbs button { width: 62px; height: 48px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+      .marquee-track { animation: none; transform: none; }
+      .marquee { overflow-x: auto; }
+      .hero-net line { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="KORVEX Visual Systems — на главную">
+        <span class="brand-mark"><img src="assets/korvex-logo.png" alt="KORVEX Visual Systems" width="176" height="176"></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#works">Работы</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a href="#tools">Инструменты</a>
+        <a href="#contact">Контакты</a>
+        <a class="nav-cta" href="https://t.me/KORVEX_design" target="_blank" rel="noopener">Написать в Telegram ↗</a>
+      </nav>
+
+      <a class="header-cta" href="https://t.me/KORVEX_design" target="_blank" rel="noopener">
+        Написать
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap" id="top">
+      <div class="hero-grid">
+        <div class="hero-copy reveal is-visible">
+          <p class="eyebrow">Андрей Пятков · KORVEX Visual Systems</p>
+          <h1>Превращаю сложные идеи в <span class="accent">ясный визуал</span>.</h1>
+          <p class="hero-lead">Графический дизайнер: айдентика, логотипы, полиграфия и digital-графика. Помогаю брендам говорить понятно, уверенно и запоминаться с первого взгляда.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">
+              Смотреть работы
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">Обсудить проект</a>
+          </div>
+          <p class="hero-status"><span class="pulse-dot" aria-hidden="true"></span> Открыт к новым проектам и заказам</p>
+        </div>
+
+        <div class="hero-stage reveal is-visible delay-1" id="heroStage" aria-label="Избранные работы KORVEX Visual Systems">
+          <svg class="hero-net" viewBox="0 0 150 150" aria-hidden="true">
+            <line x1="22" y1="30" x2="78" y2="66"/><line x1="22" y1="54" x2="78" y2="66"/>
+            <line x1="78" y1="66" x2="126" y2="34"/><line x1="78" y1="66" x2="118" y2="96"/>
+            <line x1="78" y1="66" x2="48" y2="112"/><line x1="118" y1="96" x2="128" y2="128"/>
+            <line x1="48" y1="112" x2="92" y2="124"/><line x1="92" y1="124" x2="118" y2="96"/>
+            <circle cx="22" cy="30" r="4.2" class="hollow"/><circle cx="22" cy="54" r="4.2" class="hollow"/>
+            <circle cx="78" cy="66" r="7"/><circle cx="126" cy="34" r="5"/>
+            <circle cx="118" cy="96" r="5.5"/><circle cx="48" cy="112" r="4.2" class="hollow"/>
+            <circle cx="92" cy="124" r="4.2" class="hollow"/><circle cx="128" cy="128" r="4.2" class="hollow"/>
+          </svg>
+          <span class="stage-chip"><i aria-hidden="true"></i> Identity · Print · Digital</span>
+          <figure class="stage-card">
+            <img src="assets/korvex-banner.png" alt="Фирменный баннер KORVEX Visual Systems" width="1800" height="1200" fetchpriority="high">
+            <figcaption><b>KORVEX Visual Systems</b><span>Brand System</span></figcaption>
+          </figure>
+          <div class="stage-badge" aria-hidden="true">
+            <div class="logo-crop"><img src="assets/korvex-logo.png" alt=""></div>
+            <p><span>Logo</span><span>2026</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Айдентика</span><span>Логотипы</span><span>Полиграфия</span><span>Мерч</span><span>Digital-графика</span><span>UI-концепты</span><span>Типографика</span>
+        <span>Айдентика</span><span>Логотипы</span><span>Полиграфия</span><span>Мерч</span><span>Digital-графика</span><span>UI-концепты</span><span>Типографика</span>
+      </div>
+    </div>
+
+    <!-- WORKS -->
+    <section class="section wrap" id="works">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">01 — Избранные работы</p>
+          <h2>Кейсы и концепты</h2>
+        </div>
+        <p>От знака и фирменной системы до лендинга. Нажмите на карточку, чтобы открыть кейс и посмотреть детали.</p>
+      </div>
+
+      <div class="works-grid">
+        <button class="case-card wide-7 reveal" type="button" data-case="korvex" aria-label="Открыть кейс KORVEX Visual Systems">
+          <div class="case-media">
+            <span class="case-badge">Айдентика</span>
+            <img src="assets/korvex-banner.png" alt="Баннер KORVEX Visual Systems с логотипом и сетью узлов" width="1800" height="1200" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="case-tags"><span class="tag">Брендинг</span><span class="tag">Логотип</span><span class="tag">Носители</span></div>
+            <h3>KORVEX Visual Systems</h3>
+            <p>Фирменный знак и графическая система дизайн-студии: строгая геометрия, графит и сеть узлов как метафора связей между идеями.</p>
+            <span class="case-more">Открыть кейс <span aria-hidden="true">→</span></span>
+          </div>
+        </button>
+
+        <button class="case-card wide-5 reveal delay-1" type="button" data-case="aviakassa" aria-label="Открыть кейс avia kassa">
+          <div class="case-media">
+            <span class="case-badge">Логотип</span>
+            <img src="assets/aviakassa-badge.png" alt="Логотип avia kassa в синем круге" width="1080" height="1080" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="case-tags"><span class="tag">Знак</span><span class="tag">Цвет</span><span class="tag">Айдентика</span></div>
+            <h3>avia kassa</h3>
+            <p>Лёгкий знак для сервиса авиабилетов: самолёт, взлетающий над названием, и чистый синий цвет, которому веришь.</p>
+            <span class="case-more">Открыть кейс <span aria-hidden="true">→</span></span>
+          </div>
+        </button>
+
+        <button class="case-card wide-5 reveal" type="button" data-case="balance" aria-label="Открыть кейс Balance">
+          <div class="case-media">
+            <span class="case-badge">Минимализм</span>
+            <img src="assets/balance-logo.webp" alt="Минималистичный логотип Balance из четырёх чёрных штрихов" width="600" height="600" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="case-tags"><span class="tag">Знак</span><span class="tag">Типографика</span></div>
+            <h3>Balance</h3>
+            <p>Четыре штриха, которые держат равновесие. Монохромный знак для студии, практикующей осознанный подход к форме.</p>
+            <span class="case-more">Открыть кейс <span aria-hidden="true">→</span></span>
+          </div>
+        </button>
+
+        <button class="case-card wide-7 reveal delay-1" type="button" data-case="syncy" aria-label="Открыть кейс Syncy">
+          <div class="case-media">
+            <span class="case-badge">Digital</span>
+            <img src="assets/syncy-ui.webp" alt="UI-концепт лендинга Syncy с градиентной карточкой" width="1024" height="768" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="case-tags"><span class="tag">UI</span><span class="tag">Лендинг</span><span class="tag">Градиент</span></div>
+            <h3>Syncy</h3>
+            <p>Концепт лендинга для сервиса синхронизации данных: мягкая градиентная сцена, понятная иерархия и аккуратные точки входа.</p>
+            <span class="case-more">Открыть кейс <span aria-hidden="true">→</span></span>
+          </div>
+        </button>
+
+        <a class="case-card wide-5 viskoza reveal" href="viskoza.html" aria-label="Открыть кейс Viskoza Clothing">
+          <div class="case-media">
+            <span class="case-badge">Кейс · Fashion</span>
+            <img src="assets/viskoza-ig-01.png" alt="Кейс Viskoza Clothing: обложка Instagram-карусели с манекеном в зелёном образе" width="1080" height="1350" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="case-tags"><span class="tag">Айдентика</span><span class="tag">Instagram</span><span class="tag">Промо</span></div>
+            <h3>Viskoza Clothing</h3>
+            <p>Логотип, айдентика, Instagram-карусель, промо-карточки и баннеры для бренда одежды — всё в одном кейсе.</p>
+            <span class="case-more">Смотреть кейс <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <button class="case-card wide-7 reveal delay-1 case-gradient" type="button" data-case="gradient" aria-label="Открыть кейс Gradient Forms">
+          <div class="case-media">
+            <span class="case-badge">Digital-графика</span>
+            <img src="assets/gradient-form.webp" alt="Градиентная форма мятного и бирюзового цвета с зернистой текстурой" width="465" height="620" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="case-tags"><span class="tag">Градиент</span><span class="tag">Обложки</span><span class="tag">Серия</span></div>
+            <h3>Gradient Forms</h3>
+            <p>Серия градиентных форм для обложек, соцсетей и промо: мягкие переходы, зернистая текстура и выразительный силуэт.</p>
+            <span class="case-more">Открыть кейс <span aria-hidden="true">→</span></span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section wrap" id="services">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">02 — Услуги</p>
+          <h2>Чем могу помочь</h2>
+        </div>
+        <p>Беру задачу целиком: от идеи и концепции до готовых файлов, которые можно отправлять в печать или в продакшен.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <span class="service-num">01</span>
+          <h3>Айдентика и брендинг</h3>
+          <p>Собираю визуальный язык бренда: от знака и логотипа до цельной системы, которая работает на всех носителях.</p>
+          <ul>
+            <li>Логотип, знак и логотип-локап</li>
+            <li>Палитра, типографика, сетка</li>
+            <li>Гайдлайн и правила использования</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal delay-1">
+          <span class="service-num">02</span>
+          <h3>Полиграфия и мерч</h3>
+          <p>Проектирую печатную продукцию, упаковку и фирменные предметы — аккуратно, с пониманием технологий печати.</p>
+          <ul>
+            <li>Упаковка, этикетки, визитки</li>
+            <li>Постеры, баннеры, вывески</li>
+            <li>Фирменный мерч и сувениры</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal delay-2">
+          <span class="service-num">03</span>
+          <h3>Digital-графика</h3>
+          <p>Создаю визуал для соцсетей, рекламы и интерфейсов: ярко, современно и с ясной иерархией.</p>
+          <ul>
+            <li>Рекламные креативы и обложки</li>
+            <li>Графика для соцсетей</li>
+            <li>UI-концепты и лендинги</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section wrap" id="process">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">03 — Процесс</p>
+          <h2>Как проходит работа</h2>
+        </div>
+        <p>Прозрачные этапы и понятные сроки. На каждом шаге вы видите результат и можете скорректировать направление.</p>
+      </div>
+
+      <div class="process-grid">
+        <article class="step reveal">
+          <span class="step-num">1</span>
+          <h3>Бриф и цели</h3>
+          <p>Обсуждаем задачу, аудиторию, носители и то, каким бренд должен запомниться.</p>
+        </article>
+        <article class="step reveal delay-1">
+          <span class="step-num">2</span>
+          <h3>Концепция</h3>
+          <p>Собираю мудборд, определяю визуальное направление и показываю первые идеи.</p>
+        </article>
+        <article class="step reveal delay-2">
+          <span class="step-num">3</span>
+          <h3>Дизайн и правки</h3>
+          <p>Прорабатываю выбранный вариант, тестирую на носителях и вносим правки.</p>
+        </article>
+        <article class="step reveal delay-3">
+          <span class="step-num">4</span>
+          <h3>Передача</h3>
+          <p>Отдаю исходники и файлы под печать или публикацию, остаюсь на связи по вопросам.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="section wrap" id="tools">
+      <div class="tools-layout">
+        <div class="tools-quote reveal">
+          <blockquote>Хороший дизайн — это не украшение, а <span>ясная коммуникация</span>.</blockquote>
+          <p>Поэтому начинаю с вопроса «зачем?», а не с выбора шрифта. Форма должна помогать смыслу, а не спорить с ним.</p>
+        </div>
+
+        <div class="tools-panel reveal delay-1">
+          <p class="kicker">04 — Инструменты и навыки</p>
+          <h3>Чем работаю</h3>
+          <p>Основной набор инструментов и направлений. Под задачу подключаю дополнительные форматы и носители.</p>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Figma</span>
+            <span class="skill-tag primary">Adobe Photoshop</span>
+            <span class="skill-tag">Графический дизайн</span>
+            <span class="skill-tag">Айдентика и брендинг</span>
+            <span class="skill-tag">Типографика</span>
+            <span class="skill-tag">Векторная графика</span>
+            <span class="skill-tag">Полиграфия</span>
+            <span class="skill-tag">Digital-графика</span>
+            <span class="skill-tag">UI-концепты</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section wrap" id="contact">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="kicker">05 — Контакты</p>
+          <h2>Есть идея? Давайте сделаем её <span>видимой</span>.</h2>
+          <p class="lead">Открыт к новым проектам и заказам. Напишите в Telegram — отвечу, задам пару вопросов и предложу решение.</p>
+          <div class="contact-actions">
+            <a class="btn btn-light" href="https://t.me/KORVEX_design" target="_blank" rel="noopener">
+              Написать в Telegram
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <button class="btn btn-outline-light" type="button" id="copyTg">Скопировать @KORVEX_design</button>
+          </div>
+        </div>
+        <div class="qr-card">
+          <img src="assets/qr-telegram.png" alt="QR-код Telegram @KORVEX_design" width="305" height="305" loading="lazy">
+          <p>Наведите камеру → <b>@KORVEX_design</b></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">KORVEX<small>Visual Systems</small></div>
+      </div>
+      <nav class="footer-meta" aria-label="Навигация в подвале">
+        <a href="#works">Работы</a>
+        <a href="#services">Услуги</a>
+        <a href="#contact">Контакты</a>
+        <a href="https://t.me/KORVEX_design" target="_blank" rel="noopener">Telegram ↗</a>
+      </nav>
+      <div class="footer-meta">
+        <span>© 2026 KORVEX design · Андрей Пятков</span>
+        <a class="to-top" href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- CASE DIALOG -->
+  <dialog class="case-dialog" id="caseDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Закрыть кейс">×</button>
+    <div class="dialog-inner">
+      <div class="dialog-media">
+        <div class="main-shot"><img id="dialogImage" src="" alt=""></div>
+        <div class="dialog-thumbs" id="dialogThumbs"></div>
+      </div>
+      <div class="dialog-body">
+        <p class="kicker" id="dialogCategory"></p>
+        <h2 id="dialogTitle"></h2>
+        <p class="dialog-lead" id="dialogLead"></p>
+        <div class="dialog-text" id="dialogText"></div>
+        <dl class="dialog-meta" id="dialogMeta"></dl>
+        <div class="dialog-tags" id="dialogTags"></div>
+        <div class="dialog-cta">
+          <a class="btn btn-primary" href="https://t.me/KORVEX_design" target="_blank" rel="noopener">Хочу похожий проект ↗</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      'use strict';
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ---------- cases data ---------- */
+      var CASES = {
+        korvex: {
+          category: 'Айдентика · Брендинг',
+          title: 'KORVEX Visual Systems',
+          lead: 'Фирменный знак и графическая система дизайн-студии: строгая геометрия, графит и сеть узлов как метафора связей между идеями.',
+          paragraphs: [
+            'В основе системы — сеть из точек и линий: она показывает, как разрозненные смыслы собираются в цельный визуальный язык. Знак KORVEX работает и как самостоятельный логотип, и как рамка для баннеров и обложек.',
+            'Строгая типографика и сдержанная бирюзовая линия удерживают баланс между технологичностью и живым характером бренда.'
+          ],
+          meta: [
+            ['Роль', 'Концепция, логотип, носители'],
+            ['Инструменты', 'Figma, Adobe Photoshop'],
+            ['Состав', 'Знак, логотип-локап, баннер, палитра']
+          ],
+          tags: ['Логотип', 'Брендинг', 'Визуальная система', 'Носители'],
+          images: [
+            { src: 'assets/korvex-banner.png', alt: 'Фирменный баннер KORVEX Visual Systems' },
+            { src: 'assets/korvex-logo.png', alt: 'Логотип KORVEX Visual Systems' }
+          ]
+        },
+        aviakassa: {
+          category: 'Логотип · Айдентика сервиса',
+          title: 'avia kassa',
+          lead: 'Лёгкий знак для сервиса авиабилетов: самолёт, взлетающий над названием, и чистый синий цвет, которому веришь.',
+          paragraphs: [
+            'Задача — уйти от тяжёлых клише туристических логотипов. Самолёт встроен прямо в начертание, а круглый бейдж делает знак узнаваемым даже в маленьком размере — в аватарке, на билете или в приложении.',
+            'Синий цвет выбран как сигнал движения и надёжности; белая инверсия сохраняет читаемость на тёмных и цветных фонах.'
+          ],
+          meta: [
+            ['Роль', 'Знак, логотип, цветовая система'],
+            ['Инструменты', 'Figma, векторная графика'],
+            ['Состав', 'Основной знак, инверсия, круглый бейдж']
+          ],
+          tags: ['Логотип', 'Айдентика', 'Цвет', 'Знак'],
+          images: [
+            { src: 'assets/aviakassa-badge.png', alt: 'Логотип avia kassa в синем круге' },
+            { src: 'assets/aviakassa-logo.png', alt: 'Логотип avia kassa на белом фоне' }
+          ]
+        },
+        balance: {
+          category: 'Логотип · Минимализм',
+          title: 'Balance',
+          lead: 'Четыре штриха, которые держат равновесие. Минималистичный знак для студии, практикующей осознанный подход к форме.',
+          paragraphs: [
+            'Знак собран из четырёх горизонтальных форм, поставленных друг на друга: от широкой базы к лёгкой точке сверху. Такая пирамида читается как стопка камней или баланс элементов.',
+            'Разреженная типографика с широким трекингом добавляет воздух и превращает знак в спокойный, уверенный бренд.'
+          ],
+          meta: [
+            ['Роль', 'Концепция и разработка знака'],
+            ['Инструменты', 'Figma, векторная графика'],
+            ['Состав', 'Знак, логотип-локап, монохром']
+          ],
+          tags: ['Логотип', 'Минимализм', 'Типографика'],
+          images: [
+            { src: 'assets/balance-logo.webp', alt: 'Логотип Balance: четыре чёрных штриха и надпись' }
+          ]
+        },
+        syncy: {
+          category: 'Digital · UI-концепт',
+          title: 'Syncy',
+          lead: 'Концепт лендинга для сервиса синхронизации данных: мягкая градиентная сцена, понятная иерархия и аккуратные точки входа.',
+          paragraphs: [
+            'Большой градиент в центре экрана становится главным героем: он показывает переход и синхронизацию без лишних иллюстраций. Текст и кнопки вынесены в спокойную светлую зону, чтобы интерфейс оставался читаемым.',
+            'Тёмная подложка вокруг карточки усиливает глубину и делает макет похожим на готовый продукт, а не на эскиз.'
+          ],
+          meta: [
+            ['Роль', 'UI-концепт, визуальный стиль'],
+            ['Инструменты', 'Figma'],
+            ['Состав', 'Hero-блок, футер, сетка, палитра']
+          ],
+          tags: ['UI', 'Лендинг', 'Градиент', 'Digital'],
+          images: [
+            { src: 'assets/syncy-ui.webp', alt: 'UI-концепт лендинга Syncy' },
+            { src: 'assets/gradient-form.webp', alt: 'Градиентная форма из серии Digital-графики' }
+          ]
+        },
+        viskoza: {
+          category: 'Логотип · Fashion-брендинг',
+          title: 'Viskoza Clothing',
+          lead: 'Лёгкий леттеринг для бренда одежды: тонкая линия, розовый акцент и вешалка, встроенная в начертание.',
+          paragraphs: [
+            'Знак построен на одной непрерывной линии: буквы читаются как аккуратная подпись, а в центре появляется силуэт вешалки — прямой намёк на одежду без лишних иллюстраций.',
+            'Розовый магента на тёмном фоне задаёт модный, уверенный характер, а сдержанная серая подпись CLOTHING удерживает баланс и делает логотип завершённым.'
+          ],
+          meta: [
+            ['Роль', 'Концепция, леттеринг, логотип'],
+            ['Инструменты', 'Figma, векторная графика'],
+            ['Состав', 'Логотип, подпись CLOTHING, тёмная версия']
+          ],
+          tags: ['Логотип', 'Fashion', 'Леттеринг', 'Знак'],
+          images: [
+            { src: 'assets/viskoza-logo.png', alt: 'Логотип Viskoza Clothing: розовый леттеринг с вешалкой на тёмном фоне' }
+          ]
+        },
+        gradient: {
+          category: 'Digital-графика · Серия',
+          title: 'Gradient Forms',
+          lead: 'Серия градиентных форм для обложек, соцсетей и промо-материалов: мягкие переходы и зернистая текстура.',
+          paragraphs: [
+            'Форма-неопределённость из мятного, бирюзового и тёплого жёлтого работает как акцент в digital-среде: её можно кадрировать под квадрат, сторис или обложку.',
+            'Зернистость добавляет тактильность и убирает ощущение «пластикового» градиента.'
+          ],
+          meta: [
+            ['Роль', 'Графическая серия'],
+            ['Инструменты', 'Adobe Photoshop, Figma'],
+            ['Состав', 'Плакат, обложка, паттерн']
+          ],
+          tags: ['Digital-графика', 'Градиент', 'Обложки'],
+          images: [
+            { src: 'assets/gradient-form.webp', alt: 'Градиентная форма мятного и бирюзового цвета' },
+            { src: 'assets/syncy-ui.webp', alt: 'Пример применения градиента в digital-макете' }
+          ]
+        }
+      };
+
+      /* ---------- mobile nav ---------- */
+      var burger = document.getElementById('burger');
+      var nav = document.getElementById('nav');
+      function closeNav() {
+        if (!nav.classList.contains('open')) return;
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+        burger.setAttribute('aria-label', 'Открыть меню');
+      }
+      if (burger && nav) {
+        burger.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+          burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+        });
+        nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeNav); });
+        document.addEventListener('click', function (e) {
+          if (nav.classList.contains('open') && !nav.contains(e.target) && !burger.contains(e.target)) closeNav();
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeNav(); });
+      }
+
+      /* ---------- header + scroll progress ---------- */
+      var header = document.getElementById('siteHeader');
+      var progress = document.getElementById('progress');
+      function onScroll() {
+        var y = window.scrollY || document.documentElement.scrollTop;
+        if (header) header.classList.toggle('scrolled', y > 8);
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        if (progress) progress.style.width = (h > 0 ? Math.min(100, (y / h) * 100) : 0) + '%';
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* ---------- reveal on scroll ---------- */
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        revealEls.forEach(function (el) { if (!el.classList.contains('is-visible')) io.observe(el); });
+      }
+
+      /* ---------- hero pointer parallax ---------- */
+      var stage = document.getElementById('heroStage');
+      if (stage && !reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        stage.addEventListener('pointermove', function (e) {
+          var r = stage.getBoundingClientRect();
+          var px = ((e.clientX - r.left) / r.width - 0.5) * 2;
+          var py = ((e.clientY - r.top) / r.height - 0.5) * 2;
+          stage.style.setProperty('--px', px.toFixed(3));
+          stage.style.setProperty('--py', py.toFixed(3));
+        });
+        stage.addEventListener('pointerleave', function () {
+          stage.style.setProperty('--px', '0');
+          stage.style.setProperty('--py', '0');
+        });
+      }
+
+      /* ---------- case dialog ---------- */
+      var dialog = document.getElementById('caseDialog');
+      var dialogImage = document.getElementById('dialogImage');
+      var dialogThumbs = document.getElementById('dialogThumbs');
+      var dialogCategory = document.getElementById('dialogCategory');
+      var dialogTitle = document.getElementById('dialogTitle');
+      var dialogLead = document.getElementById('dialogLead');
+      var dialogText = document.getElementById('dialogText');
+      var dialogMeta = document.getElementById('dialogMeta');
+      var dialogTags = document.getElementById('dialogTags');
+      var dialogClose = document.getElementById('dialogClose');
+      var lastTrigger = null;
+
+      function showImage(img) {
+        dialogImage.src = img.src;
+        dialogImage.alt = img.alt || '';
+        Array.prototype.forEach.call(dialogThumbs.children, function (btn) {
+          btn.classList.toggle('active', btn.dataset.src === img.src);
+        });
+      }
+
+      function openCase(key, trigger) {
+        var data = CASES[key];
+        if (!data || !dialog) return;
+        lastTrigger = trigger || null;
+        dialogCategory.textContent = data.category;
+        dialogTitle.textContent = data.title;
+        dialogLead.textContent = data.lead;
+        dialogText.innerHTML = '';
+        data.paragraphs.forEach(function (p) {
+          var el = document.createElement('p');
+          el.textContent = p;
+          dialogText.appendChild(el);
+        });
+        dialogMeta.innerHTML = '';
+        data.meta.forEach(function (row) {
+          var div = document.createElement('div');
+          var dt = document.createElement('dt');
+          dt.textContent = row[0];
+          var dd = document.createElement('dd');
+          dd.textContent = row[1];
+          div.appendChild(dt);
+          div.appendChild(dd);
+          dialogMeta.appendChild(div);
+        });
+        dialogTags.innerHTML = '';
+        data.tags.forEach(function (t) {
+          var s = document.createElement('span');
+          s.className = 'tag';
+          s.textContent = t;
+          dialogTags.appendChild(s);
+        });
+        dialogThumbs.innerHTML = '';
+        data.images.forEach(function (img, idx) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.dataset.src = img.src;
+          b.setAttribute('aria-label', 'Показать изображение ' + (idx + 1) + ': ' + (img.alt || data.title));
+          var im = document.createElement('img');
+          im.src = img.src;
+          im.alt = '';
+          im.loading = 'lazy';
+          b.appendChild(im);
+          b.addEventListener('click', function () { showImage(img); });
+          dialogThumbs.appendChild(b);
+        });
+        showImage(data.images[0]);
+        document.body.classList.add('dialog-open');
+        if (typeof dialog.showModal === 'function') dialog.showModal();
+        else dialog.setAttribute('open', '');
+        dialogClose.focus();
+      }
+
+      function closeCase() {
+        if (!dialog || !dialog.hasAttribute('open')) return;
+        if (typeof dialog.close === 'function') dialog.close();
+        else dialog.removeAttribute('open');
+      }
+
+      document.querySelectorAll('[data-case]').forEach(function (card) {
+        card.addEventListener('click', function () { openCase(card.dataset.case, card); });
+      });
+      if (dialogClose) dialogClose.addEventListener('click', closeCase);
+      if (dialog) {
+        dialog.addEventListener('click', function (e) { if (e.target === dialog) closeCase(); });
+        dialog.addEventListener('close', function () {
+          document.body.classList.remove('dialog-open');
+          if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+        });
+      }
+
+      /* ---------- copy Telegram ---------- */
+      var toast = document.getElementById('toast');
+      var toastTimer = null;
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+      }
+      var copyBtn = document.getElementById('copyTg');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var text = '@KORVEX_design';
+          function fallback() {
+            try {
+              var ta = document.createElement('textarea');
+              ta.value = text;
+              ta.setAttribute('readonly', '');
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand('copy');
+              document.body.removeChild(ta);
+              showToast('Скопировано: ' + text);
+            } catch (err) {
+              showToast('Не удалось скопировать — напишите в Telegram');
+            }
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () { showToast('Скопировано: ' + text); }, fallback);
+          } else fallback();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
